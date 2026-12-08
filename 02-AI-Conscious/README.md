@@ -125,5 +125,8 @@
 
 ### 4) 의식 검증 방법 및 최종 판단
 
-- 토론 기록 링크 추가 예정
+- <img width="569" height="472" alt="image" src="https://github.com/user-attachments/assets/412e94a7-b1ad-4ede-8d05-bec6190b32db" />
+- <img width="569" height="385" alt="image" src="https://github.com/user-attachments/assets/52140044-8710-4450-b4ae-a53e42ceac07" />
+
+
 
